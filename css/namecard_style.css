@@ -1,0 +1,73 @@
+/*
+body
+    div (page)
+        header (p-header)
+        nav (p-nav)
+        main (p-main)
+        footer (p-footer)
+ 
+ */
+
+body {
+  /* background-color: #EBEBD8; */
+  font-family: "Apple Gothic";
+}
+
+.page {
+  display: grid;
+  grid-template-columns: 100px 1fr;
+  grid-template-rows: auto 1fr;
+  grid-template-areas:
+    "header header"
+    "nav main"
+    "footer footer";
+  min-height: 100dvh;
+  gap: 10px;
+}
+
+.p-header {
+  grid-area: header;
+  text-align: center;
+  background-color: #9ba685;
+  border-radius: 10px;
+}
+
+.p-nav {
+  grid-area: nav;
+  background-color: #637545;
+  border-radius: 10px;
+}
+
+.p-div {
+  display: flex;
+  gap: 7px;
+  flex-direction: column;
+  position: sticky;
+  top: 0;
+  margin-top: 35px;
+}
+
+.p-div > a {
+  padding: 5px;
+  border: 1px;
+  border-radius: 7px;
+  background-color: #9ba685;
+  text-decoration: none;
+  color: inherit;
+}
+
+.p-main {
+  grid-area: main;
+  background-color: #ebebd8;
+  border-radius: 10px;
+}
+
+.p-footer {
+  grid-area: footer;
+  background-color: #9ba685;
+  border-radius: 10px;
+}
+
+.page > * {
+  padding: 5px;
+}
